@@ -1,0 +1,8 @@
+body{margin:0;font:14px "Segoe UI",sans-serif;background:#fbfcfd;color:#17202a;font-variant-numeric:tabular-nums}
+header{background:#8e1f2f;color:#fff;padding:8px 16px;display:flex;justify-content:space-between}
+main{padding:16px;max-width:900px}
+nav button{margin:0 6px 12px 0}
+input,button{font:inherit;padding:5px 8px}
+:focus{outline:3px solid #e5a400;background:#fff3c4;color:#17202a}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #d8dde3;padding:5px;text-align:left}
+.n{text-align:right}tr[tabindex]{cursor:pointer}

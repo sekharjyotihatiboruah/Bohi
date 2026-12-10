@@ -1,0 +1,4 @@
+{"productName":"Bahi","version":"0.1.0","identifier":"in.bahi.desktop",
+"build":{"beforeBuildCommand":"npm run build","beforeDevCommand":"npm run dev","devUrl":"http://localhost:1420","frontendDist":"../dist"},
+"app":{"windows":[{"title":"Bahi","width":1100,"height":720}]},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/icon.ico","icons/icon.png"]}}

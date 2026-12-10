@@ -1,0 +1,10 @@
+[package]
+name = "bahi"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+bahi-core = { path = "../.." }
+rusqlite = "=0.31.0"
+tauri = { version = "2", features = [] }
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
